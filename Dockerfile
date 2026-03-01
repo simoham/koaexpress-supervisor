@@ -13,7 +13,11 @@ RUN cd /app/koa-app && npm install
 RUN cd supervisord && cp supervisord.conf /etc
 RUN cd supervisord && cp -r supervisor.d /etc
 
+RUN ls -la /etc
+RUN ls -la /etc/supervisor.d/
+
 EXPOSE 3333
 EXPOSE 3334
 
-CMD ["/usr/bin/supervisord", "-c", "/etc/supervisord.conf"]
+CMD ["/usr/bin/supervisord", "-n", "-c", "/etc/supervisord.conf"]
+#CMD ["sleep", "40000"]
