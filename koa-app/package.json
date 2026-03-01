@@ -1,0 +1,14 @@
+{
+  "name": "koa-app",
+  "version": "1.0.0",
+  "main": "server-koa.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "koa": "^3.1.2"
+  }
+}
