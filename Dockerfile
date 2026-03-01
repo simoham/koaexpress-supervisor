@@ -10,7 +10,9 @@ RUN cd /app/express-app && npm install
 RUN cd /app/koa-app && npm install
 
 
-RUN cp 
+RUN cd supervisord && cp supervisord.conf /etc
+RUN cd supervisord && cp -r supervisor.d /etc
+
 EXPOSE 3333
 EXPOSE 3334
 
